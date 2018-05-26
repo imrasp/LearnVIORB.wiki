@@ -1,5 +1,5 @@
 # ROS camera_calibration
-
+Geometric camera calibration, also referred to as camera resectioning, estimates the parameters of a lens and image sensor of an image or video camera. You can use these parameters to correct for lens distortion, measure the size of an object in world units, or determine the location of the camera in the scene. 
 ## Installation 
 ```
 rosdep install camera_calibration
@@ -14,6 +14,7 @@ rosrun cv_camera cv_camera_node
 rosrun camera_calibration cameracalibrator.py --size 9x6 --square 0.023 image:=/cv_camera/image_raw camera:=/cv_camera/
 ```
 ## Tips for calibration
+* the goal is to get as many 3d -> 2d point correspondences as possible, filling as much as possible of the volume of space of interest that is observed by the camera. The size of the squares directly affects how many data points you get per image (larger squares implies less visible corners/points). 
 * Should take images for calibration from different points of view and angles, with as big difference between angles as possible (all three Euler angles should vary). The more views are you using the better calibration will be.
 * Make sure you have the largest possible calibration pattern and get a nice pattern professionally printed. Make sure each square is at least 8cm x 8cm. Also, make sure one side of the calibration pattern has an odd number of squares and the other side has an even number of squares (e.g 9×6 or 7×8). It’s important for detecting the pose of the target correctly. 
 * Make sure your printed pattern has enough white border around it, otherwise it may not be easily detected by most toolboxes
@@ -32,3 +33,5 @@ References:
 * http://wiki.ros.org/cv_camera
 * http://wiki.ros.org/camera_calibration
 * https://dsp.stackexchange.com/questions/1567/how-do-i-get-the-most-accurate-camera-calibration?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+* https://dsp.stackexchange.com/questions/19347/how-does-chessboard-configuration-affect-camera-calibration?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
+* https://www.mathworks.com/help/vision/ug/camera-calibration.html
