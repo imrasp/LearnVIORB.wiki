@@ -1,3 +1,13 @@
+#Mobius Configuration
+## Download
+```
+https://www.mobius-actioncam.com/downloads-info/
+```
+## Setting
+Note that auto balance and auto focus have to be turn off
+
+![setting](https://user-images.githubusercontent.com/23768684/40576380-6af9e532-611f-11e8-8b14-1515f0232afb.png)
+![setting](https://user-images.githubusercontent.com/23768684/40576388-828426c2-611f-11e8-90d8-1f6f5f946f41.png)
 ## Lens type
 Mobius 'Lens A' 'Lens B' 'Lens C' and 'Lens C2' Compared
 ![](https://cdn.shopify.com/s/files/1/0340/3525/files/MobiusLensTypesCompared_1024x1024.jpg?283939997818779304)
@@ -12,4 +22,5 @@ Mobius 'Lens A' 'Lens B' 'Lens C' and 'Lens C2' Compared
 * ☼ One Red flash - The camera has taken a picture.
 * ○ Steady Green - The battery is charging
 
-REF: http://www.mytempfiles.info/mobius/MobiusManual.pdf
+### References
+* http://www.mytempfiles.info/mobius/MobiusManual.pdf
